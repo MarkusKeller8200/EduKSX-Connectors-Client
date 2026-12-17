@@ -8,7 +8,7 @@ Schlüssel, Probelauf, Fehlercodes und Nachverfolgung ab und kennt die zwei Abl�
 Grundlage sind die Profile aus EduKSX-Architektur (`spec/v1/connector-profile-*.schema.json`, Festlegung SP10) zum
 Vertrag 2.x der Connectors. Die Profile liegen unverändert unter `resources/spec`.
 
-Stand: erste Fassung, nicht veröffentlicht, am echten System nicht geprüft.
+Stand: erste Fassung, auf Packagist als `dev-main` abrufbar, noch ohne Version; am echten System nicht geprüft.
 
 ## Einbinden
 
@@ -86,11 +86,13 @@ composer ci:check   # Pint, PHPStan (Stufe 8) und PHPUnit
 | --- | --- |
 | Erste Fassung mit Tests gegen eine Attrappe | Im Test |
 | GitHub-Blueprint 0.14.0 angewendet (Dateien, Labels, Meilensteine) | Erledigt |
-| Einstellungen des Repositorys (Standard-Branch `main`, Rulesets, Themen, Actions, Dependabot): Secret `BLUEPRINT_ADMIN_TOKEN` setzen und Workflow «Einstellungen anwenden» starten | Offen |
-| Lizenz: MIT wie `eduksx/core` angenommen, von Projektverantwortliche:r zu bestätigen | Offen |
+| Standard-Branch `main`, Repository öffentlich (17.12.2026) | Erledigt |
+| Übrige Einstellungen des Repositorys (Rulesets, Themen, Actions, Dependabot): Secret `BLUEPRINT_ADMIN_TOKEN` setzen und Workflow «Einstellungen anwenden» starten | Offen |
+| Lizenz MIT wie `eduksx/core` (mit dem Steckbrief bestätigt) | Erledigt |
 | Pint und PHPStan (Stufe 8) laufen im Prüfbefehl `composer ci:check` | Im Test |
 | Prüfung am echten System (EduKSX-Connectors #279, #280) | Offen |
-| Veröffentlichung über Packagist nach Freigabe | Offen |
+| Auf Packagist eingereicht, wird automatisch nachgeführt (17.12.2026) | Erledigt |
+| Erste Version 0.1.0 nach Release-Freigabe | Offen |
 | Registry stellt auf den Client um (Schritt 9 im Plan, braucht zuerst EduKSX-Registry #371) | Offen |
 
 ## Mitmachen
