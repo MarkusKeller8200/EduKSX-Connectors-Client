@@ -14,7 +14,7 @@ final readonly class Profile
 {
     /**
      * @param  array<string, string>  $headers
-     * @param  array<string, array{method: string, path: string, effect: string, dry_run: bool, errors: array<string, string>}>  $operations
+     * @param  array<string, array{method: string, path: string, effect: string, dry_run: bool, errors: array<int, string>}>  $operations
      */
     private function __construct(
         public string $name,
@@ -80,10 +80,10 @@ final readonly class Profile
 
     public function errorCode(string $operation, int $status): string
     {
-        return $this->operation($operation)['errors'][(string) $status] ?? $this->defaultError;
+        return $this->operation($operation)['errors'][$status] ?? $this->defaultError;
     }
 
-    /** @return array{method: string, path: string, effect: string, dry_run: bool, errors: array<string, string>} */
+    /** @return array{method: string, path: string, effect: string, dry_run: bool, errors: array<int, string>} */
     private function operation(string $key): array
     {
         return $this->operations[$key] ?? throw new InvalidArgumentException('Unbekannte Operation: '.$key);

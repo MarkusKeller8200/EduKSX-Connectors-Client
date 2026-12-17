@@ -7,4 +7,4 @@ Es gelten die Regeln in [AGENTS.md](../AGENTS.md), insbesondere der Abschnitt «
 - Status-Labels nachführen (`_2 in Arbeit`, danach `_3 Beta-Test`; PRs mit `Refs #n` erledigen das beim Öffnen
   und Merge selbst, Teil-PRs mit `Teil von #n`), Commits mit `Refs #n`.
 - Änderungen in `CHANGELOG.md` unter «Unveröffentlicht» eintragen; `VERSION`, Tags und Releases nicht ändern.
-- Vor dem Commit `composer test` ausführen. **Datenschutz:** Keine Zugangsdaten anhängen.
+- Vor dem Commit `composer ci:check` ausführen. **Datenschutz:** Keine Zugangsdaten anhängen.

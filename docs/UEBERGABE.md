@@ -13,7 +13,7 @@ danach wird er geschlossen.
 
 - `main` = `abc1234` (kurz, was der letzte Commit war). Arbeitsbaum sauber? CI auf `main` grün?
 - Letztes Release **v0.1.0** (Datum). Release in Arbeit? Nächstes nur auf ausdrückliche Freigabe.
-- Prüfen: `composer test` (Anzahl Tests, Dauer); weitere Prüfungen mit Befehl.
+- Prüfen: `composer ci:check` (Anzahl Tests, Dauer); weitere Prüfungen mit Befehl.
 
 **Offene Issues und ihr Status**
 

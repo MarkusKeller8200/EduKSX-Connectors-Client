@@ -31,7 +31,12 @@
     "scripts": {
         "test": "@php vendor/bin/phpunit",
         "lint": "@php vendor/bin/pint --test",
-        "analyse": "@php vendor/bin/phpstan analyse src --level=8 --no-progress"
+        "analyse": "@php vendor/bin/phpstan analyse src --level=8 --no-progress",
+        "ci:check": [
+            "@lint",
+            "@analyse",
+            "@test"
+        ]
     },
     "config": {
         "sort-packages": true

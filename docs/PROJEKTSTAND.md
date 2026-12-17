@@ -18,4 +18,4 @@
 ## Technik
 
 - Aufbau, wichtige Module, Datenablage, Schnittstellen – so knapp, dass ein neuer Chat sich zurechtfindet.
-- Prüfen: `composer test`
+- Prüfen: `composer ci:check`

@@ -77,7 +77,7 @@ wie es das Profil vorgibt.
 
 ```bash
 composer install
-composer test
+composer ci:check   # Pint, PHPStan (Stufe 8) und PHPUnit
 ```
 
 ## Offene Punkte
@@ -88,7 +88,7 @@ composer test
 | GitHub-Blueprint 0.14.0 angewendet (Dateien, Labels, Meilensteine) | Erledigt |
 | Einstellungen des Repositorys (Standard-Branch `main`, Rulesets, Themen, Actions, Dependabot): Secret `BLUEPRINT_ADMIN_TOKEN` setzen und Workflow «Einstellungen anwenden» starten | Offen |
 | Lizenz: MIT wie `eduksx/core` angenommen, von Projektverantwortliche:r zu bestätigen | Offen |
-| `composer lint` (Pint) und `composer analyse` (PHPStan) sind eingerichtet, aber noch nicht gelaufen und nicht im Prüfbefehl | Offen |
+| Pint und PHPStan (Stufe 8) laufen im Prüfbefehl `composer ci:check` | Im Test |
 | Prüfung am echten System (EduKSX-Connectors #279, #280) | Offen |
 | Veröffentlichung über Packagist nach Freigabe | Offen |
 | Registry stellt auf den Client um (Schritt 9 im Plan, braucht zuerst EduKSX-Registry #371) | Offen |

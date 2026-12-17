@@ -55,7 +55,7 @@ Datenschutzstelle einbeziehen (z. B. Vorabkontrolle bzw. Datenschutz-Folgenabsch
 | Welche Website steht bei «About»?                                         | automatisch                                                                                                                                                                                                                         |
 | In welchen Sprachen wird die Oberfläche ausgeliefert?                     | de-CH                                                                                                                                                                                                                               |
 | Gibt es Plugins oder Module mit eigener Version?                          | nein                                                                                                                                                                                                                                |
-| Mit welchem Befehl laufen alle Prüfungen?                                 | composer test                                                                                                                                                                                                                       |
+| Mit welchem Befehl laufen alle Prüfungen?                                 | composer ci:check                                                                                                                                                                                                                       |
 | In welcher Datei steht die Versionsnummer?                                | VERSION                                                                                                                                                                                                                             |
 | Mit welcher Version startet das Projekt?                                  | 0.1.0                                                                                                                                                                                                                               |
 | Mit welchen KI-Agenten wird gearbeitet?                                   | Claude                                                                                                                                                                                                                              |
@@ -72,7 +72,7 @@ abgestimmt (Status je Punkt: BESCHLOSSEN, EMPFOHLEN, OFFEN, ZU PRÜFEN):
 | ------------ | ---------------------------------------------- | ------ |
 | Technik      | PHP · PHP 8.3+, Guzzle 7 (Paket, ohne Laravel) | OFFEN  |
 | Ordner       | Quellcode, `tests/`, `docs/`                   | OFFEN  |
-| Prüfungen    | `composer test` (Workflow «pruefungen»)        | OFFEN  |
+| Prüfungen    | `composer ci:check` (Workflow «pruefungen»)        | OFFEN  |
 | Version      | `VERSION` mit 0.1.0                            | OFFEN  |
 | Auslieferung | nur Quellcode                                  | OFFEN  |
 

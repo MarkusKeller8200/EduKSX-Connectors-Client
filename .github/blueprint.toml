@@ -24,7 +24,7 @@ datenschutz = "Keine Zugangsdaten anhängen."
 # Wo sieht man die Version? (für «Fehler melden»)
 version_ort = "unter «Versionen» bzw. im Fuss der Anwendung"
 # Befehl, der vor jedem Commit alle Prüfungen ausführt (für PR-Vorlage und CONTRIBUTING)
-pruefbefehl = "composer test"
+pruefbefehl = "composer ci:check"
 # Zusätzliche Punkte für die Checkliste der PR-Vorlage, z. B. ["Nur erfundene Testdaten"]
 pr_checkliste = []
 # Abschnitt «Entwicklungsumgebung» in CONTRIBUTING.md (Markdown), leer = kein Abschnitt
