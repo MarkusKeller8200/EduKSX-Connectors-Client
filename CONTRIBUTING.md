@@ -35,7 +35,7 @@ Status eines Issues:
 1. Nur freigegebene Issues (`_1 bereit`) umsetzen; grössere Vorhaben zuerst als Issue abstimmen.
 2. Commit-Nachricht: erste Zeile kurz, darunter das Warum; mit `Refs #n` auf Issues verweisen.
 3. **CHANGELOG.md:** Eintrag unter «Unveröffentlicht» (Neu / Geändert / Behoben).
-4. Pull Request gegen `main` mit ausgefüllter Checkliste; `composer test` muss grün sein.
+4. Pull Request gegen `main` mit ausgefüllter Checkliste; `composer ci:check` muss grün sein.
 5. **Abhängigkeiten:** Neue Bibliotheken, Werkzeuge oder Dienste in `docs/third-party.json` eintragen (mit Lizenz; `python3 .github/blueprint/third_party.py --erfassen` übernimmt sie aus den Paketdateien).
 
 ## Versionen und Releases

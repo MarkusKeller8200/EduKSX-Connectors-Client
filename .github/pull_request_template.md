@@ -20,7 +20,7 @@ Teil des Vorhabens: «Teil von #n» statt «Refs #n», dann bleibt das Issue nac
 
 ## Checkliste
 
-- [ ] `composer test` läuft lokal ohne Fehler
+- [ ] `composer ci:check` läuft lokal ohne Fehler
 - [ ] Neue oder geänderte Funktionen haben Tests
 - [ ] Eintrag in `CHANGELOG.md` unter «Unveröffentlicht» (Neu / Geändert / Behoben)
 - [ ] Doku nachgeführt

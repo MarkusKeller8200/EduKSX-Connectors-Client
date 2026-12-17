@@ -1,6 +1,6 @@
 # Übergabe an einen neuen Chat – EduKSX-Connectors-Client
 
-Stand: **JJJJ-MM-TT (hh:mm)** – ein Satz zum Stand (letztes Release, laufender Meilenstein, was im Beta-Test ist).
+Stand: **2026-12-17 (22:45)** – Blueprint 0.14.0 angewendet, erste Fassung des Clients im Test (EduKSX-Connectors #243), noch kein Release; Meilenstein «0.1.0 – Erste Fassung».
 [PROJEKTSTAND.md](PROJEKTSTAND.md) (aktuell), [PROJEKTSTAND-ARCHIV.md](PROJEKTSTAND-ARCHIV.md) (Verlauf), Konzepte in
 `docs/KONZEPT-*.md`. Bei jeder Übergabe nachführen, spätestens wenn in einem Chat oder Thread alles erledigt ist –
 danach wird er geschlossen.
@@ -13,7 +13,7 @@ danach wird er geschlossen.
 
 - `main` = `abc1234` (kurz, was der letzte Commit war). Arbeitsbaum sauber? CI auf `main` grün?
 - Letztes Release **v0.1.0** (Datum). Release in Arbeit? Nächstes nur auf ausdrückliche Freigabe.
-- Prüfen: `composer test` (Anzahl Tests, Dauer); weitere Prüfungen mit Befehl.
+- Prüfen: `composer ci:check` (Anzahl Tests, Dauer); weitere Prüfungen mit Befehl.
 
 **Offene Issues und ihr Status**
 
