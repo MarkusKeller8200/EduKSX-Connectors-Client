@@ -58,7 +58,7 @@ sicherheit_nicht_im_bereich = []
 [repository]
 # «oeffentlich» oder «privat». Geändert wird die Sichtbarkeit NUR mit «apply.py --sichtbarkeit» (Schutz vor
 # versehentlichem Veröffentlichen); «auto»-Werte unten richten sich nach der Sichtbarkeit.
-sichtbarkeit = "privat"
+sichtbarkeit = "oeffentlich"
 standard_branch = "main"          # Workflows des Blueprints erwarten «main»
 beschreibung = "PHP-Client eduksx/connectors-client für die EduKSX-Connectors: Aufruf, Schlüssel, Probelauf, feste Fehlercodes und Nachverfolgung nach den Profilen «Escola-Dossier» und «Deepsign-Unterschrift» – für Entwickler:innen der Module." # Text bei «About» (Pflicht; Start-Checkliste: Zweck)
 # Website bei «About» (Pflicht): eigene Adresse, "auto" = GitHub-Pages- bzw. App-Adresse (Variable APP_URL der Umgebung
