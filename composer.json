@@ -1,0 +1,39 @@
+{
+    "name": "eduksx/connectors-client",
+    "description": "PHP-Client für die EduKSX-Connectors: Aufruf, Schlüssel, Probelauf, Fehlercodes und Nachverfolgung nach den Profilen «Escola-Dossier» und «Deepsign-Unterschrift».",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Markus Keller"
+        }
+    ],
+    "require": {
+        "php": "^8.3",
+        "ext-json": "*",
+        "guzzlehttp/guzzle": "^7.9"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.20",
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^12.0 || ^13.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "EduKSX\\ConnectorsClient\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "EduKSX\\ConnectorsClient\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "@php vendor/bin/phpunit",
+        "lint": "@php vendor/bin/pint --test",
+        "analyse": "@php vendor/bin/phpstan analyse src --level=8 --no-progress"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
