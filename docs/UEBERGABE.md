@@ -40,6 +40,14 @@ Schliessen erst nach «getestet ok» bzw. abgehakter Testliste.
 Neueste oben. Je Sitzung: Datum und Zeit, Thema, umgesetzte Issues, Entscheide (mit Datum), Offenes. Ältere Sitzungen
 gelegentlich gekürzt nach `PROJEKTSTAND-ARCHIV.md` verschieben.
 
+### Sitzung 2026-12-28 (01:10–) – Anmeldung am öffentlichen Service (#8)
+
+- `PublicService` und `ServiceSession` umgesetzt, gegen den echten Service (`server/dienst`) mit nachgebautem Escola und Entra
+  durchgespielt. Status: Im Test.
+- Mit echten Konten nicht geprüft. Status: Offen.
+- Module von EduKSX verwenden den Service nicht, nur den internen Connector-Server (EduKSX-Architektur #419). Status: Erledigt.
+- Weiterhin offen: fehlende Aufrufe für die Registry (#10, `triage`), erste Version 0.1.0. Status: Offen.
+
 ### Sitzung JJJJ-MM-TT (hh:mm–) – Thema
 
 - …
