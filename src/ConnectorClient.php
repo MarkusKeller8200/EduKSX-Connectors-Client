@@ -16,7 +16,7 @@ class ConnectorClient
 {
     private readonly ClientInterface $http;
 
-    public function __construct(private readonly Connection $connection, ?ClientInterface $http = null)
+    public function __construct(public readonly Connection $connection, ?ClientInterface $http = null)
     {
         $this->http = $http ?? new Client;
     }
@@ -49,7 +49,10 @@ class ConnectorClient
             'query' => self::query($query),
         ];
         // Schlüssel und Nachverfolgung lassen sich nicht übersteuern.
-        $options['headers']['X-API-Key'] = $this->connection->apiKey();
+        unset($options['headers']['X-API-Key']);
+        if (! $this->connection->keyless) {
+            $options['headers']['X-API-Key'] = $this->connection->apiKey();
+        }
         $options['headers']['X-Request-Id'] = $requestId;
         if ($multipart !== []) {
             $options['multipart'] = $multipart;
